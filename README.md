@@ -1,5 +1,6 @@
-  # Context-Aware-Trust-Governance-for-Adaptive-Security-in-collaborative-Smart-City-Services.
-This repo implements the “Context-Aware Trust Governance for Adaptive Security in Collaborative Smart City Services” framework, featuring real-time environmental sensing, dynamic trust computation, MultiChain-based security, and automated ECC escalation for adaptive smart agriculture security.
+  # ATRG:Adaptive Trust and Risk Governance for Secure Collaborative IoT Services
+  
+This repo implements the “ATRG:Adaptive Trust and Risk Governance for Secure Collaborative IoT Services” framework, featuring real-time environmental sensing, dynamic trust computation, MultiChain-based security, and automated ECC escalation for adaptive smart agriculture security.
 
 [![Python 3.9+](https://img.shields.io/badge/python-3.9%2B-blue)](https://www.python.org/downloads/)
 [![MultiChain](https://img.shields.io/badge/MultiChain-2.3.3-orange)](https://www.multichain.com/)
